@@ -47,3 +47,7 @@ The example above is intentionally minimal. A few things to wire up for real use
 
 **Scheduled Legal Job Visibility: Observability**
 - **Scheduled Legal Job Visibility:** Capture on the server (`POST /v1/errors/capture`); scrub PII before sending. Flags (`/v1/flags`), metrics (`/v1/metrics`), and logs (`/v1/logs`) are separate modules that share the same key.
+
+## Further reading
+
+- [Error Tracking Explained: Silent Failures Across Cron Jobs, Workers, and Web API](docs/error-tracking-explained-silent-failures-across-c-jzkant.md)
